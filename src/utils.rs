@@ -83,6 +83,7 @@ pub fn add_todo<P: AsRef<Path>>(
 }
 
 /// Edit an existing todo's title/description (fields that are None are left unchanged).
+#[allow(dead_code)]
 #[allow(clippy::uninlined_format_args)]
 pub fn edit_todo<P: AsRef<Path>>(
     path: P,

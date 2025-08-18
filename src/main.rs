@@ -88,7 +88,7 @@ fn run_app(terminal: &mut Terminal<CrosstermBackend<io::Stdout>>) -> Result<(), 
                 }
                 KeyCode::Up => {
                     if selected_index > 0 {
-                        selected_index -= 1;
+                        selected_index = selected_index.saturating_sub(1);
                     }
                 }
                 KeyCode::Down => {
